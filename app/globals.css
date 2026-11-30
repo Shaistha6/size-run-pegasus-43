@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+/* Shared size, spacing and state tokens */
+@theme {
+  --spacing-gutter: 1rem;
+  --spacing-size-button: 3.5rem;
+  --spacing-bar: 5rem;
+  --aspect-photo: 4 / 3;
+  --color-ink: #111111;
+  --color-muted: #595959;
+  --color-sold-out: #e5e5e5;
+  --color-low-stock: #b45309;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-ink);
+}

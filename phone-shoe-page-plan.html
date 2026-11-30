@@ -1,0 +1,110 @@
+<html><head><meta charset="utf-8"><title>Size Run: Phone Shoe Page Plan</title></head><body>
+<h1>Size Run: Phone Shoe Page Plan</h1>
+<p>Nike Pegasus 43 launch page · Zero University student concept · 27 November 2026 · Mentor: Hope</p>
+<p><b>Goal:</b> get phone shoppers to the right size without pinching.</p>
+
+<h2>Screen and rules</h2>
+<ul>
+<li>Planned for a 375px wide phone (375 × 667 reference screen), in one column with no sideways scrolling.</li>
+<li>Side padding is 16px, leaving 343px for content. The hero photo and bottom bar are full width.</li>
+<li>All sizes below are width × height in pixels. "At least" means the section can grow with its content.</li>
+<li>Every size button is at least 44 × 44.</li>
+<li>Sold-out sizes are greyed out and stay in place.</li>
+</ul>
+
+<h2>Page order at a glance</h2>
+<table border="1" cellpadding="6" style="border-collapse:collapse">
+<tr><th>Order</th><th>Part</th><th>Size</th><th>Starts at</th></tr>
+<tr><td>1</td><td>Name and price</td><td>343 × 96</td><td>0</td></tr>
+<tr><td>2</td><td>Hero photo</td><td>375 × 281</td><td>96</td></tr>
+<tr><td>3</td><td>Size heading</td><td>343 × 48</td><td>377</td></tr>
+<tr><td>4</td><td>Size grid</td><td>343 × 440</td><td>425</td></tr>
+<tr><td>5</td><td>Status line and stock key</td><td>343 × 48</td><td>865</td></tr>
+<tr><td>6</td><td>Tech copy</td><td>343 × at least 160</td><td>913</td></tr>
+<tr><td>7</td><td>Reviews</td><td>343 × at least 96</td><td>After Tech copy</td></tr>
+<tr><td>8</td><td>Details</td><td>343 × at least 305</td><td>After Reviews</td></tr>
+<tr><td>Pinned</td><td>Add to Bag bar</td><td>375 × 80</td><td>Bottom of screen</td></tr>
+</table>
+<p>Starting points are measured from the top of the page and rounded to whole pixels.</p>
+
+<h2>1. Name and price (343 × 96)</h2>
+<p>Nike Pegasus 43, Black/White-Volt, $140.00. USD is assumed because the data lists no currency.</p>
+
+<h2>2. Hero photo (375 × 281)</h2>
+<p>One main photo in a 4:3 frame. The space is held before the photo loads. A labelled placeholder is used because no photos were supplied.</p>
+
+<h2>3. Size heading (343 × 48)</h2>
+<p>"Select size (US men's / women's)".</p>
+
+<h2>4. Size grid (343 × 440)</h2>
+<ul>
+<li>4 columns and 7 rows with 8px gaps.</li>
+<li>Each button is about 80 × 56, above the 44 × 44 minimum.</li>
+<li>Each button shows the men's size above the women's size.</li>
+<li>All 26 sizes are always shown in the order below, read left to right.</li>
+</ul>
+<table border="1" cellpadding="6" style="border-collapse:collapse">
+<tr><th>Row</th><th>Column 1</th><th>Column 2</th><th>Column 3</th><th>Column 4</th></tr>
+<tr><td>1</td><td style="background:#d9d9d9">M 3.5 / W 5 (sold out)</td><td>M 4 / W 5.5 (low)</td><td>M 4.5 / W 6</td><td>M 5 / W 6.5</td></tr>
+<tr><td>2</td><td>M 5.5 / W 7</td><td>M 6 / W 7.5</td><td>M 6.5 / W 8</td><td>M 7 / W 8.5</td></tr>
+<tr><td>3</td><td>M 7.5 / W 9</td><td>M 8 / W 9.5</td><td>M 8.5 / W 10</td><td>M 9 / W 10.5 (low)</td></tr>
+<tr><td>4</td><td>M 9.5 / W 11 (low)</td><td style="background:#d9d9d9">M 10 / W 11.5 (sold out)</td><td>M 10.5 / W 12</td><td>M 11 / W 12.5 (low)</td></tr>
+<tr><td>5</td><td>M 11.5 / W 13</td><td>M 12 / W 13.5</td><td>M 12.5 / W 14</td><td>M 13 / W 14.5</td></tr>
+<tr><td>6</td><td>M 13.5 / W 15</td><td>M 14 / W 15.5</td><td>M 14.5 / W 16</td><td>M 15 / W 16.5 (low)</td></tr>
+<tr><td>7</td><td style="background:#d9d9d9">M 15.5 / W 17 (sold out)</td><td style="background:#d9d9d9">M 16 / W 17.5 (sold out)</td><td></td><td></td></tr>
+</table>
+<h3>Button states</h3>
+<ul>
+<li><b>Available:</b> white with a dark border.</li>
+<li><b>Low stock:</b> available style with a corner dot.</li>
+<li><b>Sold out:</b> greyed out with a diagonal line, in the same position and at the same size. It cannot be selected and is announced as sold out.</li>
+<li><b>Selected:</b> black with white text.</li>
+<li><b>Keyboard focus:</b> an outline outside the button.</li>
+</ul>
+<p>No state changes a button's size or border thickness. Colour is never the only signal.</p>
+
+<h2>5. Status line and stock key (343 × 48)</h2>
+<p>The first line explains the low-stock dot. The second shows the EU size, the quantity left or "Select a size". The space is always reserved.</p>
+
+<h2>6. Tech copy (343 × at least 160)</h2>
+<p>Below the sizes, reached by scrolling. Product description and technology notes, with placeholder text until copy is supplied.</p>
+
+<h2>7. Reviews (343 × at least 96)</h2>
+<p>Below the sizes, reached by scrolling. Shows "No reviews yet" until real reviews exist.</p>
+
+<h2>8. Details (343 × at least 305)</h2>
+<p>Launch date of 10 December 2026 in a 48px line, then more photos, each in a 343 × 257 frame (4:3). A "Student concept" note closes the page.</p>
+
+<h2>Pinned: Add to Bag bar (375 × 80)</h2>
+<ul>
+<li>Contains a 343 × 56 button.</li>
+<li>The button shows the chosen size and any low-stock quantity, so shoppers see it without scrolling to the status line.</li>
+<li>Tapping it with no size chosen shows "Select a size" on the button and in the status line, then scrolls to the grid.</li>
+<li>It is a demonstration only, with no checkout. The page has bottom padding so the bar never hides content.</li>
+</ul>
+
+<h2>Keeping the page still</h2>
+<ul>
+<li>The size grid is present as soon as the page appears.</li>
+<li>Photos have fixed frames before they load.</li>
+<li>Fonts are hosted with the page, with a size-matched fallback.</li>
+<li>Nothing is inserted above the grid after loading.</li>
+</ul>
+
+<h2>Testing and targets</h2>
+<ul>
+<li>Layout shift of 0, and main content visible within 2.5 seconds.</li>
+<li>Response delay (Total Blocking Time) of 200ms or less.</li>
+<li>JavaScript 180KB or less compressed, hero photo 100KB or less, fonts 50KB or less.</li>
+<li>Run Lighthouse on its slow-phone mobile setting 3 times and take the middle result.</li>
+<li>Confirm the grid is in the same position before and after photos and fonts load.</li>
+<li>On a full 375 × 667 screen, the first two rows of sizes show above the bottom bar. Browser toolbars reduce the visible height, so check this on a real phone.</li>
+</ul>
+
+<h2>Questions for Hope</h2>
+<ol>
+<li>Is one grid of all 26 sizes right, or should there be a men's and women's toggle?</li>
+<li>Before 10 December, should the button read "Add to Bag" or show the launch date?</li>
+<li>Are labelled placeholder photos acceptable for submission?</li>
+</ol>
+</body></html>
